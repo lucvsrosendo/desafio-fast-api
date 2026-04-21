@@ -1,0 +1,39 @@
+{
+  "name": "node-formula-1",
+  "version": "1.0.0",
+  "description": "REST API temática de Fórmula 1 com Fastify, TypeScript e Zod.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/server.js",
+  "types": "dist/server.d.ts",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsup src/server.ts --format esm --dts --clean",
+    "start": "node dist/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "fastify",
+    "formula-1",
+    "nodejs",
+    "typescript",
+    "zod"
+  ],
+  "author": "",
+  "dependencies": {
+    "fastify": "^5.3.2",
+    "fastify-type-provider-zod": "^4.0.2",
+    "zod": "^3.24.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "tsup": "^8.5.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.2"
+  }
+}
